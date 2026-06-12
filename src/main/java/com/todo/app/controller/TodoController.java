@@ -21,7 +21,7 @@ public class TodoController {
 
 	@RequestMapping(value="/")
 	public String index(Model model) {
-		logger.info("ログ出力aaa");
+		logger.info("ログ出力aaaaaa");
 		List<Todo> list = todoMapper.selectAll();
 		model.addAttribute("todos",list);
 		return "index";
